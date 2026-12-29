@@ -1,0 +1,274 @@
+{
+  "bomberman": {
+    "dsh-tui": {
+      "window": "600x520",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=600x520",
+      "screenshot": "results/screenshots/bomberman/dsh-tui.png",
+      "static_issues": []
+    },
+    "droid": {
+      "window": "600x520",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=600x520",
+      "screenshot": "results/screenshots/bomberman/droid.png",
+      "static_issues": []
+    },
+    "omp": {
+      "window": "600x520",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=600x520",
+      "screenshot": "results/screenshots/bomberman/omp.png",
+      "static_issues": []
+    },
+    "claude": {
+      "window": "600x520",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=600x520",
+      "screenshot": "results/screenshots/bomberman/claude.png",
+      "static_issues": []
+    },
+    "opencode": {
+      "window": "600x520",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=600x520",
+      "screenshot": "results/screenshots/bomberman/opencode.png",
+      "static_issues": [
+        "CJK_no_font(3x)"
+      ]
+    }
+  },
+  "flappy": {
+    "dsh-tui": {
+      "window": "480x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=480x640",
+      "screenshot": "results/screenshots/flappy/dsh-tui.png",
+      "static_issues": []
+    },
+    "droid": {
+      "window": "480x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=480x640",
+      "screenshot": "results/screenshots/flappy/droid.png",
+      "static_issues": []
+    },
+    "omp": {
+      "window": "480x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=480x640",
+      "screenshot": "results/screenshots/flappy/omp.png",
+      "static_issues": []
+    },
+    "claude": {
+      "window": "480x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=480x640",
+      "screenshot": "results/screenshots/flappy/claude.png",
+      "static_issues": [
+        "CJK_no_font(1x)"
+      ]
+    },
+    "opencode": {
+      "window": "480x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=480x640",
+      "screenshot": "results/screenshots/flappy/opencode.png",
+      "static_issues": [
+        "0..255_color(222, 216, 149)",
+        "CJK_check_font(2x)"
+      ]
+    }
+  },
+  "snake": {
+    "dsh-tui": {
+      "window": "560x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=560x560",
+      "screenshot": "results/screenshots/snake/dsh-tui.png",
+      "static_issues": []
+    },
+    "droid": {
+      "window": "560x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=560x560",
+      "screenshot": "results/screenshots/snake/droid.png",
+      "static_issues": []
+    },
+    "omp": {
+      "window": "560x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=560x560",
+      "screenshot": "results/screenshots/snake/omp.png",
+      "static_issues": []
+    },
+    "claude": {
+      "window": "560x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=560x560",
+      "screenshot": "results/screenshots/snake/claude.png",
+      "static_issues": []
+    },
+    "opencode": {
+      "window": "560x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=560x560",
+      "screenshot": "results/screenshots/snake/opencode.png",
+      "static_issues": []
+    }
+  },
+  "breakout": {
+    "dsh-tui": {
+      "window": "640x480",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x480",
+      "screenshot": "results/screenshots/breakout/dsh-tui.png",
+      "static_issues": []
+    },
+    "droid": {
+      "window": "640x480",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x480",
+      "screenshot": "results/screenshots/breakout/droid.png",
+      "static_issues": []
+    },
+    "omp": {
+      "window": "640x480",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x480",
+      "screenshot": "results/screenshots/breakout/omp.png",
+      "static_issues": [
+        "CJK_no_font(2x)"
+      ]
+    },
+    "claude": {
+      "window": "640x480",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x480",
+      "screenshot": "results/screenshots/breakout/claude.png",
+      "static_issues": []
+    },
+    "opencode": {
+      "window": "640x480",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x480",
+      "screenshot": "results/screenshots/breakout/opencode.png",
+      "static_issues": []
+    }
+  },
+  "tetris": {
+    "dsh-tui": {
+      "window": "420x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=420x560",
+      "screenshot": "results/screenshots/tetris/dsh-tui.png",
+      "static_issues": []
+    },
+    "droid": {
+      "window": "420x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=420x560",
+      "screenshot": "results/screenshots/tetris/droid.png",
+      "static_issues": []
+    },
+    "omp": {
+      "window": "420x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=420x560",
+      "screenshot": "results/screenshots/tetris/omp.png",
+      "static_issues": [
+        "CJK_no_font(8x)"
+      ]
+    },
+    "claude": {
+      "window": "420x560",
+      "real_ok": false,
+      "real_msg": "LOVE_REAL_ERR: main.lua:92: attempt to call field 'unpack' (a nil value)",
+      "screenshot": null,
+      "static_issues": []
+    },
+    "opencode": {
+      "window": "420x560",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=420x560",
+      "screenshot": "results/screenshots/tetris/opencode.png",
+      "static_issues": [
+        "CJK_no_font(9x)"
+      ]
+    }
+  },
+  "tank-low": {
+    "dsh-tui": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-low/dsh-tui.png",
+      "static_issues": []
+    },
+    "droid": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-low/droid.png",
+      "static_issues": []
+    },
+    "omp": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-low/omp.png",
+      "static_issues": []
+    },
+    "claude": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-low/claude.png",
+      "static_issues": []
+    },
+    "opencode": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-low/opencode.png",
+      "static_issues": []
+    }
+  },
+  "tank-high": {
+    "dsh-tui": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-high/dsh-tui.png",
+      "static_issues": []
+    },
+    "droid": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-high/droid.png",
+      "static_issues": []
+    },
+    "omp": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-high/omp.png",
+      "static_issues": []
+    },
+    "claude": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-high/claude.png",
+      "static_issues": []
+    },
+    "opencode": {
+      "window": "640x640",
+      "real_ok": true,
+      "real_msg": "LOVE_REAL_OK win=640x640",
+      "screenshot": "results/screenshots/tank-high/opencode.png",
+      "static_issues": []
+    }
+  }
+}

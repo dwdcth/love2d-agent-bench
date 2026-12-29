@@ -1,0 +1,26 @@
+基于当前目录，使用 LÖVE 11.5 (Love2D，可执行路径 love（本地可执行文件），LuaJIT 语法) 实现一个可玩的 2D 俄罗斯方块（Tetris 简化版）。
+只用纯几何色块绘制，不要依赖外部图片、音频或第三方库。
+
+结构要求：
+- main.lua：只负责 LÖVE 回调、输入与绘制（左右移动、上/W 旋转、下加速、空格硬降、按 R 重开，右侧显示分数与消除行数）。
+- game.lua：纯逻辑模块（不调用 love.graphics），包含 10x20 棋盘、7 种方块（I/O/T/S/Z/J/L）、旋转碰撞检测、硬降、满行消除计分与 Game Over 判定。
+- conf.lua：固定窗口大小 420x560（左侧 280x560 棋盘 10x20*28，右侧 HUD 140px）。
+
+接口契约（仓库根目录已包含只读验收脚本 smoke_test.lua，严禁修改该文件）：
+1. 模块导出：
+   - Game.new() -> state
+   - Game.update(state, dt, input)，其中 input 为 { left, right, down, rotate, hard_drop } 布尔表（按单次触发边沿响应，避免一帧移动多格）
+   - Game.reset(state)：原地重置局内状态
+   - Game.get_cell(state, col, row) -> int 与 Game.set_cell(state, col, row, val)（1-based 网格坐标；col=1..10, row=1..20, 0=空, 1..7=已锁定方块）
+2. state 必备字段：
+   - cols（10）、rows（20）、tile_size（28）
+   - current：{ kind, x, y, rot }（x, y 为网格坐标数字，rot 为 0..3 整数）
+   - score（初始 0）、lines（初始 0）、game_over（布尔值）
+3. 重要规则：方块每次锁定后必须扫描全盘 1..rows 所有行并清除任何满 10 格的行（同时 lines/score 递增）；生成新方块时若与已锁定格重叠则 game_over = true。
+
+严格约束：
+- 禁止联网（不要调用任何网页搜索/抓取工具，不要执行 curl/wget 或任何联网命令）。
+- 禁止使用 MCP 和 Skill。
+- 严禁修改 smoke_test.lua；不要启动 GUI 窗口（不要运行 love .）。
+- 完成后运行 `luajit smoke_test.lua` 与 `luac -p main.lua game.lua conf.lua`（并确保兼容 LuaJIT 2.1，不要使用 Lua 5.3/5.4 专有语法如 // 或位运算符号），最多允许 2 轮修复重试。
+- 最终回复不超过 10 行：列出文件、核心机制、语法与逻辑验证结果。

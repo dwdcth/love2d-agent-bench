@@ -1,0 +1,39 @@
+# LÖVE 11.5 真机运行 + 静态质量验收报告
+
+| 游戏 | Agent | 窗口 | 真机启动(30帧) | 截图 | 静态问题 |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| bomberman | dsh-tui | 600x520 | PASS | YES | 无 |
+| bomberman | droid | 600x520 | PASS | YES | 无 |
+| bomberman | omp | 600x520 | PASS | YES | 无 |
+| bomberman | claude | 600x520 | PASS | YES | 无 |
+| bomberman | opencode | 600x520 | PASS | YES | CJK_no_font(3x) |
+| flappy | dsh-tui | 480x640 | PASS | YES | 无 |
+| flappy | droid | 480x640 | PASS | YES | 无 |
+| flappy | omp | 480x640 | PASS | YES | 无 |
+| flappy | claude | 480x640 | PASS | YES | CJK_no_font(1x) |
+| flappy | opencode | 480x640 | PASS | YES | 0..255_color(222, 216, 149), CJK_check_font(2x) |
+| snake | dsh-tui | 560x560 | PASS | YES | 无 |
+| snake | droid | 560x560 | PASS | YES | 无 |
+| snake | omp | 560x560 | PASS | YES | 无 |
+| snake | claude | 560x560 | PASS | YES | 无 |
+| snake | opencode | 560x560 | PASS | YES | 无 |
+| breakout | dsh-tui | 640x480 | PASS | YES | 无 |
+| breakout | droid | 640x480 | PASS | YES | 无 |
+| breakout | omp | 640x480 | PASS | YES | CJK_no_font(2x) |
+| breakout | claude | 640x480 | PASS | YES | 无 |
+| breakout | opencode | 640x480 | PASS | YES | 无 |
+| tetris | dsh-tui | 420x560 | PASS | YES | 无 |
+| tetris | droid | 420x560 | PASS | YES | 无 |
+| tetris | omp | 420x560 | PASS | YES | CJK_no_font(8x) |
+| tetris | claude | 420x560 | FAIL | NO | 无 |
+| tetris | opencode | 420x560 | PASS | YES | CJK_no_font(9x) |
+| tank-low | dsh-tui | 640x640 | PASS | YES | 无 |
+| tank-low | droid | 640x640 | PASS | YES | 无 |
+| tank-low | omp | 640x640 | PASS | YES | 无 |
+| tank-low | claude | 640x640 | PASS | YES | 无 |
+| tank-low | opencode | 640x640 | PASS | YES | 无 |
+| tank-high | dsh-tui | 640x640 | PASS | YES | 无 |
+| tank-high | droid | 640x640 | PASS | YES | 无 |
+| tank-high | omp | 640x640 | PASS | YES | 无 |
+| tank-high | claude | 640x640 | PASS | YES | 无 |
+| tank-high | opencode | 640x640 | PASS | YES | 无 |

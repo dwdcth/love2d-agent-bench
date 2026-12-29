@@ -1,0 +1,12 @@
+# Local runs, raw logs, and secrets
+runs/
+worktrees/
+*.env
+*.key
+*.pem
+*secrets*
+*credentials*
+configs/
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,2288 @@
+{
+  "games": [
+    "bomberman",
+    "flappy",
+    "snake",
+    "breakout",
+    "tetris",
+    "tank-low"
+  ],
+  "aggregates": [
+    {
+      "agent": "dsh-tui",
+      "n": 6,
+      "passes": 6,
+      "clean_visual": 6,
+      "wall_avg": 70.5,
+      "in_avg": 11542.5,
+      "cr_avg": 106752.0,
+      "out_avg": 5495.5,
+      "tot_avg": 123790.0,
+      "hit": 90.2,
+      "req_m_avg": 10.2,
+      "req_a_avg": 1.0,
+      "tc_avg": 10.5,
+      "loc_avg": 345.3,
+      "cost_all_avg": 0.0687,
+      "cost_main_avg": 0.0677,
+      "cost_all_sum": 0.4121,
+      "vio_cnt": 0
+    },
+    {
+      "agent": "droid",
+      "n": 6,
+      "passes": 6,
+      "clean_visual": 6,
+      "wall_avg": 78.3,
+      "in_avg": 26193.7,
+      "cr_avg": 96333.3,
+      "out_avg": 4587.3,
+      "tot_avg": 127114.3,
+      "hit": 78.6,
+      "req_m_avg": 8.3,
+      "req_a_avg": 0.0,
+      "tc_avg": 8.0,
+      "loc_avg": 286.8,
+      "cost_all_avg": 0.0793,
+      "cost_main_avg": 0.0793,
+      "cost_all_sum": 0.4757,
+      "vio_cnt": 0
+    },
+    {
+      "agent": "omp",
+      "n": 6,
+      "passes": 6,
+      "clean_visual": 4,
+      "wall_avg": 104.7,
+      "in_avg": 15132.3,
+      "cr_avg": 156528.0,
+      "out_avg": 6097.0,
+      "tot_avg": 177757.3,
+      "hit": 91.2,
+      "req_m_avg": 12.2,
+      "req_a_avg": 0.0,
+      "tc_avg": 13.0,
+      "loc_avg": 276.0,
+      "cost_all_avg": 0.0904,
+      "cost_main_avg": 0.0904,
+      "cost_all_sum": 0.5422,
+      "vio_cnt": 0
+    },
+    {
+      "agent": "claude",
+      "n": 6,
+      "passes": 5,
+      "clean_visual": 4,
+      "wall_avg": 75.4,
+      "in_avg": 17500.8,
+      "cr_avg": 174472.0,
+      "out_avg": 6742.0,
+      "tot_avg": 198714.8,
+      "hit": 90.9,
+      "req_m_avg": 8.7,
+      "req_a_avg": 0.0,
+      "tc_avg": 9.0,
+      "loc_avg": 310.3,
+      "cost_all_avg": 0.1012,
+      "cost_main_avg": 0.1012,
+      "cost_all_sum": 0.6075,
+      "vio_cnt": 0
+    },
+    {
+      "agent": "opencode",
+      "n": 6,
+      "passes": 6,
+      "clean_visual": 3,
+      "wall_avg": 105.5,
+      "in_avg": 33757.0,
+      "cr_avg": 133048.0,
+      "out_avg": 7843.5,
+      "tot_avg": 174648.5,
+      "hit": 79.8,
+      "req_m_avg": 10.7,
+      "req_a_avg": 1.0,
+      "tc_avg": 12.3,
+      "loc_avg": 320.0,
+      "cost_all_avg": 0.1129,
+      "cost_main_avg": 0.1116,
+      "cost_all_sum": 0.6774,
+      "vio_cnt": 0
+    }
+  ],
+  "raw": {
+    "bomberman": {
+      "dsh-tui": {
+        "agent": "dsh-tui",
+        "exit_code": 0,
+        "wall_seconds": 66.84,
+        "model_cfg": "glm-5.3 (dsh 0.4.0-rc.2 headless, reasoningEffort=low)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 444,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "600x520",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=600x520",
+        "metrics": {
+          "input_tokens": 10594,
+          "cache_read_tokens": 56576,
+          "cache_write_tokens": 0,
+          "output_tokens": 6023,
+          "total_tokens": 73193,
+          "cost_usd": null,
+          "turns": 1,
+          "tool_calls": {
+            "bash": 2,
+            "read": 1,
+            "write": 3
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 8,
+          "requests_main": 7,
+          "requests_aux": 1,
+          "input_tokens": 11556,
+          "cache_read_tokens": 56576,
+          "cache_write_tokens": 0,
+          "output_tokens": 6037,
+          "total_tokens": 74169,
+          "aux_input_tokens": 962,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 14,
+          "unified_cost_all": 0.055969,
+          "unified_cost_main": 0.05476,
+          "first_system_bytes": 3483,
+          "first_tools_bytes": 17127,
+          "first_up_bytes": 23411,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 66455,
+          "ttft_ms_first": 1242,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "droid": {
+        "agent": "droid",
+        "exit_code": 0,
+        "wall_seconds": 68.07,
+        "model_cfg": "custom:glm-5.3 (anthropic, reasoning=low, only-tools)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 390,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "600x520",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=600x520",
+        "metrics": {
+          "input_tokens": 23981,
+          "cache_read_tokens": 56192,
+          "cache_write_tokens": 0,
+          "output_tokens": 4368,
+          "total_tokens": 84541,
+          "cost_usd": null,
+          "turns": 6,
+          "tool_calls": {
+            "Read": 1,
+            "Create": 3,
+            "Execute": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 6,
+          "requests_main": 6,
+          "requests_aux": 0,
+          "input_tokens": 23981,
+          "cache_read_tokens": 56192,
+          "cache_write_tokens": 0,
+          "output_tokens": 4368,
+          "total_tokens": 84541,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.063722,
+          "unified_cost_main": 0.063722,
+          "first_system_bytes": 15450,
+          "first_tools_bytes": 24643,
+          "first_up_bytes": 42895,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 61864,
+          "ttft_ms_first": 4506,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "omp": {
+        "agent": "omp",
+        "exit_code": 0,
+        "wall_seconds": 62.62,
+        "model_cfg": "glm-5.3 (anthropic, thinking=low, clean PI_CODING_AGENT_DIR)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 337,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "600x520",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=600x520",
+        "metrics": {
+          "input_tokens": 13393,
+          "cache_read_tokens": 56896,
+          "cache_write_tokens": 0,
+          "output_tokens": 4142,
+          "total_tokens": 74431,
+          "cost_usd": 0.05033296824,
+          "turns": 7,
+          "tool_calls": {
+            "read": 3,
+            "write": 3,
+            "bash": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 7,
+          "requests_main": 7,
+          "requests_aux": 0,
+          "input_tokens": 13393,
+          "cache_read_tokens": 56896,
+          "cache_write_tokens": 0,
+          "output_tokens": 4142,
+          "total_tokens": 74431,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.050333,
+          "unified_cost_main": 0.050333,
+          "first_system_bytes": 10581,
+          "first_tools_bytes": 10739,
+          "first_up_bytes": 24148,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 60937,
+          "ttft_ms_first": 3251,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "claude": {
+        "agent": "claude",
+        "exit_code": 0,
+        "wall_seconds": 100.8,
+        "model_cfg": "glm-5.3[1m] (anthropic, effort=low, safe-mode)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 400,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "600x520",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=600x520",
+        "metrics": {
+          "input_tokens": 23508,
+          "cache_read_tokens": 165440,
+          "cache_write_tokens": 0,
+          "output_tokens": 6556,
+          "total_tokens": 195504,
+          "cost_usd": 0.36416000000000004,
+          "turns": 11,
+          "tool_calls": {
+            "Read": 1,
+            "Write": 3,
+            "Bash": 4,
+            "Edit": 2
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 9,
+          "requests_main": 9,
+          "requests_aux": 0,
+          "input_tokens": 23508,
+          "cache_read_tokens": 165440,
+          "cache_write_tokens": 0,
+          "output_tokens": 6556,
+          "total_tokens": 195504,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.104952,
+          "unified_cost_main": 0.104952,
+          "first_system_bytes": 8748,
+          "first_tools_bytes": 48680,
+          "first_up_bytes": 60211,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 99883,
+          "ttft_ms_first": 3231,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "opencode": {
+        "agent": "opencode",
+        "exit_code": 0,
+        "wall_seconds": 111.6,
+        "model_cfg": "glm-5.3#low (anthropic, isolated XDG)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 416,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "600x520",
+        "static_issues": [
+          "CJK_no_font(3x)"
+        ],
+        "real_msg": "LOVE_REAL_OK win=600x520",
+        "metrics": {
+          "input_tokens": 32265,
+          "cache_read_tokens": 88832,
+          "cache_write_tokens": 0,
+          "output_tokens": 8857,
+          "total_tokens": 129954,
+          "cost_usd": 0.1021533131,
+          "turns": 8,
+          "tool_calls": {
+            "read": 3,
+            "write": 3,
+            "edit": 2,
+            "shell": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 9,
+          "requests_main": 8,
+          "requests_aux": 1,
+          "input_tokens": 33488,
+          "cache_read_tokens": 88832,
+          "cache_write_tokens": 0,
+          "output_tokens": 8873,
+          "total_tokens": 131193,
+          "aux_input_tokens": 1223,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 16,
+          "unified_cost_all": 0.103682,
+          "unified_cost_main": 0.102153,
+          "first_system_bytes": 14564,
+          "first_tools_bytes": 12111,
+          "first_up_bytes": 29484,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 111398,
+          "ttft_ms_first": 1105,
+          "filtered_foreign_rows": 0
+        }
+      }
+    },
+    "flappy": {
+      "dsh-tui": {
+        "agent": "dsh-tui",
+        "exit_code": 0,
+        "wall_seconds": 22.91,
+        "model_cfg": "glm-5.3 (dsh 0.4.0-rc.2 headless, reasoningEffort=low)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 210,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "480x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=480x640",
+        "metrics": {
+          "input_tokens": 4758,
+          "cache_read_tokens": 24064,
+          "cache_write_tokens": 0,
+          "output_tokens": 1971,
+          "total_tokens": 30793,
+          "cost_usd": null,
+          "turns": 1,
+          "tool_calls": {
+            "bash": 2,
+            "write": 3
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 5,
+          "requests_main": 4,
+          "requests_aux": 1,
+          "input_tokens": 5430,
+          "cache_read_tokens": 24064,
+          "cache_write_tokens": 0,
+          "output_tokens": 1984,
+          "total_tokens": 31478,
+          "aux_input_tokens": 672,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 13,
+          "unified_cost_all": 0.021979,
+          "unified_cost_main": 0.021121,
+          "first_system_bytes": 3482,
+          "first_tools_bytes": 17136,
+          "first_up_bytes": 22491,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 22509,
+          "ttft_ms_first": 1253,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "droid": {
+        "agent": "droid",
+        "exit_code": 0,
+        "wall_seconds": 35.83,
+        "model_cfg": "custom:glm-5.3 (anthropic, reasoning=low, only-tools)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 175,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "480x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=480x640",
+        "metrics": {
+          "input_tokens": 17786,
+          "cache_read_tokens": 64768,
+          "cache_write_tokens": 0,
+          "output_tokens": 1881,
+          "total_tokens": 84435,
+          "cost_usd": null,
+          "turns": 7,
+          "tool_calls": {
+            "Read": 1,
+            "Create": 3,
+            "Edit": 1,
+            "Execute": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 7,
+          "requests_main": 7,
+          "requests_aux": 0,
+          "input_tokens": 17786,
+          "cache_read_tokens": 64768,
+          "cache_write_tokens": 0,
+          "output_tokens": 1881,
+          "total_tokens": 84435,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.048477,
+          "unified_cost_main": 0.048477,
+          "first_system_bytes": 15449,
+          "first_tools_bytes": 24650,
+          "first_up_bytes": 41972,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low",
+            "none"
+          ],
+          "main_asked_efforts_seen": [
+            "low",
+            "none"
+          ],
+          "api_ms_sum": 27510,
+          "ttft_ms_first": 1370,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "omp": {
+        "agent": "omp",
+        "exit_code": 0,
+        "wall_seconds": 26.03,
+        "model_cfg": "glm-5.3 (anthropic, thinking=low, clean PI_CODING_AGENT_DIR)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 153,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "480x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=480x640",
+        "metrics": {
+          "input_tokens": 9590,
+          "cache_read_tokens": 31360,
+          "cache_write_tokens": 0,
+          "output_tokens": 1490,
+          "total_tokens": 42440,
+          "cost_usd": 0.0270643982,
+          "turns": 5,
+          "tool_calls": {
+            "read": 2,
+            "write": 3,
+            "bash": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 5,
+          "requests_main": 5,
+          "requests_aux": 0,
+          "input_tokens": 9590,
+          "cache_read_tokens": 31360,
+          "cache_write_tokens": 0,
+          "output_tokens": 1490,
+          "total_tokens": 42440,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.027064,
+          "unified_cost_main": 0.027064,
+          "first_system_bytes": 10587,
+          "first_tools_bytes": 10748,
+          "first_up_bytes": 23228,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 24563,
+          "ttft_ms_first": 3298,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "claude": {
+        "agent": "claude",
+        "exit_code": 0,
+        "wall_seconds": 50.5,
+        "model_cfg": "glm-5.3[1m] (anthropic, effort=low, safe-mode)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 223,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "480x640",
+        "static_issues": [
+          "CJK_no_font(1x)"
+        ],
+        "real_msg": "LOVE_REAL_OK win=480x640",
+        "metrics": {
+          "input_tokens": 19136,
+          "cache_read_tokens": 80256,
+          "cache_write_tokens": 0,
+          "output_tokens": 3173,
+          "total_tokens": 102565,
+          "cost_usd": 0.21513300000000002,
+          "turns": 8,
+          "tool_calls": {
+            "Bash": 2,
+            "Read": 1,
+            "Write": 3,
+            "Edit": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 6,
+          "requests_main": 6,
+          "requests_aux": 0,
+          "input_tokens": 19136,
+          "cache_read_tokens": 80256,
+          "cache_write_tokens": 0,
+          "output_tokens": 3173,
+          "total_tokens": 102565,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.060123,
+          "unified_cost_main": 0.060123,
+          "first_system_bytes": 8742,
+          "first_tools_bytes": 48685,
+          "first_up_bytes": 59288,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 49912,
+          "ttft_ms_first": 2990,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "opencode": {
+        "agent": "opencode",
+        "exit_code": 0,
+        "wall_seconds": 67.76,
+        "model_cfg": "glm-5.3#low (anthropic, isolated XDG)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 236,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "480x640",
+        "static_issues": [
+          "0..255_color(222, 216, 149)",
+          "CJK_check_font(2x)"
+        ],
+        "real_msg": "LOVE_REAL_OK win=480x640",
+        "metrics": {
+          "input_tokens": 24723,
+          "cache_read_tokens": 128560,
+          "cache_write_tokens": 0,
+          "output_tokens": 5242,
+          "total_tokens": 158525,
+          "cost_usd": 0.0898879836,
+          "turns": 12,
+          "tool_calls": {
+            "read": 4,
+            "write": 3,
+            "edit": 3,
+            "shell": 4
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 13,
+          "requests_main": 12,
+          "requests_aux": 1,
+          "input_tokens": 25663,
+          "cache_read_tokens": 128560,
+          "cache_write_tokens": 0,
+          "output_tokens": 5255,
+          "total_tokens": 159478,
+          "aux_input_tokens": 940,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 13,
+          "unified_cost_all": 0.091066,
+          "unified_cost_main": 0.089888,
+          "first_system_bytes": 14565,
+          "first_tools_bytes": 12117,
+          "first_up_bytes": 28561,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 67649,
+          "ttft_ms_first": 929,
+          "filtered_foreign_rows": 0
+        }
+      }
+    },
+    "snake": {
+      "dsh-tui": {
+        "agent": "dsh-tui",
+        "exit_code": 0,
+        "wall_seconds": 24.01,
+        "model_cfg": "glm-5.3 (dsh 0.4.0-rc.2 headless, reasoningEffort=low)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 220,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "560x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=560x560",
+        "metrics": {
+          "input_tokens": 5067,
+          "cache_read_tokens": 30720,
+          "cache_write_tokens": 0,
+          "output_tokens": 2070,
+          "total_tokens": 37857,
+          "cost_usd": null,
+          "turns": 1,
+          "tool_calls": {
+            "bash": 3,
+            "write": 3
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 6,
+          "requests_main": 5,
+          "requests_aux": 1,
+          "input_tokens": 5818,
+          "cache_read_tokens": 30720,
+          "cache_write_tokens": 0,
+          "output_tokens": 2086,
+          "total_tokens": 38624,
+          "aux_input_tokens": 751,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 16,
+          "unified_cost_all": 0.024858,
+          "unified_cost_main": 0.023894,
+          "first_system_bytes": 3482,
+          "first_tools_bytes": 17141,
+          "first_up_bytes": 22615,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 23522,
+          "ttft_ms_first": 2206,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "droid": {
+        "agent": "droid",
+        "exit_code": 0,
+        "wall_seconds": 43.52,
+        "model_cfg": "custom:glm-5.3 (anthropic, reasoning=low, only-tools)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 198,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "560x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=560x560",
+        "metrics": {
+          "input_tokens": 13500,
+          "cache_read_tokens": 46528,
+          "cache_write_tokens": 0,
+          "output_tokens": 2245,
+          "total_tokens": 62273,
+          "cost_usd": null,
+          "turns": 5,
+          "tool_calls": {
+            "Read": 1,
+            "Create": 3,
+            "Edit": 1,
+            "Execute": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 5,
+          "requests_main": 5,
+          "requests_aux": 0,
+          "input_tokens": 13500,
+          "cache_read_tokens": 46528,
+          "cache_write_tokens": 0,
+          "output_tokens": 2245,
+          "total_tokens": 62273,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.039428,
+          "unified_cost_main": 0.039428,
+          "first_system_bytes": 15449,
+          "first_tools_bytes": 24654,
+          "first_up_bytes": 42095,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 37245,
+          "ttft_ms_first": 3446,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "omp": {
+        "agent": "omp",
+        "exit_code": 0,
+        "wall_seconds": 34.25,
+        "model_cfg": "glm-5.3 (anthropic, thinking=low, clean PI_CODING_AGENT_DIR)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 174,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "560x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=560x560",
+        "metrics": {
+          "input_tokens": 9856,
+          "cache_read_tokens": 40128,
+          "cache_write_tokens": 0,
+          "output_tokens": 1718,
+          "total_tokens": 51702,
+          "cost_usd": 0.030955839159999998,
+          "turns": 6,
+          "tool_calls": {
+            "read": 3,
+            "write": 3,
+            "bash": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 6,
+          "requests_main": 6,
+          "requests_aux": 0,
+          "input_tokens": 9856,
+          "cache_read_tokens": 40128,
+          "cache_write_tokens": 0,
+          "output_tokens": 1718,
+          "total_tokens": 51702,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.030956,
+          "unified_cost_main": 0.030956,
+          "first_system_bytes": 10589,
+          "first_tools_bytes": 10751,
+          "first_up_bytes": 23352,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 32893,
+          "ttft_ms_first": 3140,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "claude": {
+        "agent": "claude",
+        "exit_code": 0,
+        "wall_seconds": 21.49,
+        "model_cfg": "glm-5.3[1m] (anthropic, effort=low, safe-mode)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 203,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "560x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=560x560",
+        "metrics": {
+          "input_tokens": 17499,
+          "cache_read_tokens": 48128,
+          "cache_write_tokens": 0,
+          "output_tokens": 2156,
+          "total_tokens": 67783,
+          "cost_usd": 0.16545899999999997,
+          "turns": 6,
+          "tool_calls": {
+            "Read": 1,
+            "Write": 3,
+            "Bash": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 4,
+          "requests_main": 4,
+          "requests_aux": 0,
+          "input_tokens": 17499,
+          "cache_read_tokens": 48128,
+          "cache_write_tokens": 0,
+          "output_tokens": 2156,
+          "total_tokens": 67783,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.044313,
+          "unified_cost_main": 0.044313,
+          "first_system_bytes": 8741,
+          "first_tools_bytes": 48691,
+          "first_up_bytes": 59411,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 21076,
+          "ttft_ms_first": 1662,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "opencode": {
+        "agent": "opencode",
+        "exit_code": 0,
+        "wall_seconds": 44.22,
+        "model_cfg": "glm-5.3#low (anthropic, isolated XDG)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 200,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "560x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=560x560",
+        "metrics": {
+          "input_tokens": 25937,
+          "cache_read_tokens": 13232,
+          "cache_write_tokens": 0,
+          "output_tokens": 2869,
+          "total_tokens": 42038,
+          "cost_usd": 0.04695365334,
+          "turns": 4,
+          "tool_calls": {
+            "read": 2,
+            "write": 3,
+            "shell": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 5,
+          "requests_main": 4,
+          "requests_aux": 1,
+          "input_tokens": 26955,
+          "cache_read_tokens": 13232,
+          "cache_write_tokens": 0,
+          "output_tokens": 2884,
+          "total_tokens": 43071,
+          "aux_input_tokens": 1018,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 15,
+          "unified_cost_all": 0.048233,
+          "unified_cost_main": 0.046954,
+          "first_system_bytes": 14566,
+          "first_tools_bytes": 12119,
+          "first_up_bytes": 28684,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 44370,
+          "ttft_ms_first": 2938,
+          "filtered_foreign_rows": 0
+        }
+      }
+    },
+    "breakout": {
+      "dsh-tui": {
+        "agent": "dsh-tui",
+        "exit_code": 0,
+        "wall_seconds": 53.95,
+        "model_cfg": "glm-5.3 (dsh 0.4.0-rc.2 headless, reasoningEffort=low)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 262,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x480",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x480",
+        "metrics": {
+          "input_tokens": 7847,
+          "cache_read_tokens": 100096,
+          "cache_write_tokens": 0,
+          "output_tokens": 3236,
+          "total_tokens": 111179,
+          "cost_usd": null,
+          "turns": 1,
+          "tool_calls": {
+            "bash": 5,
+            "read": 1,
+            "write": 3,
+            "edit": 3
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 13,
+          "requests_main": 12,
+          "requests_aux": 1,
+          "input_tokens": 8565,
+          "cache_read_tokens": 100096,
+          "cache_write_tokens": 0,
+          "output_tokens": 3248,
+          "total_tokens": 111909,
+          "aux_input_tokens": 718,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 12,
+          "unified_cost_all": 0.053731,
+          "unified_cost_main": 0.052822,
+          "first_system_bytes": 3484,
+          "first_tools_bytes": 17135,
+          "first_up_bytes": 22536,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 53147,
+          "ttft_ms_first": 3575,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "droid": {
+        "agent": "droid",
+        "exit_code": 0,
+        "wall_seconds": 53.74,
+        "model_cfg": "custom:glm-5.3 (anthropic, reasoning=low, only-tools)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 256,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x480",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x480",
+        "metrics": {
+          "input_tokens": 21800,
+          "cache_read_tokens": 69312,
+          "cache_write_tokens": 0,
+          "output_tokens": 3703,
+          "total_tokens": 94815,
+          "cost_usd": null,
+          "turns": 7,
+          "tool_calls": {
+            "Read": 1,
+            "Create": 3,
+            "Execute": 2,
+            "Edit": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 7,
+          "requests_main": 7,
+          "requests_aux": 0,
+          "input_tokens": 21800,
+          "cache_read_tokens": 69312,
+          "cache_write_tokens": 0,
+          "output_tokens": 3703,
+          "total_tokens": 94815,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.062254,
+          "unified_cost_main": 0.062254,
+          "first_system_bytes": 15452,
+          "first_tools_bytes": 24649,
+          "first_up_bytes": 42019,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 46438,
+          "ttft_ms_first": 995,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "omp": {
+        "agent": "omp",
+        "exit_code": 0,
+        "wall_seconds": 46.07,
+        "model_cfg": "glm-5.3 (anthropic, thinking=low, clean PI_CODING_AGENT_DIR)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 264,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x480",
+        "static_issues": [
+          "CJK_no_font(2x)"
+        ],
+        "real_msg": "LOVE_REAL_OK win=640x480",
+        "metrics": {
+          "input_tokens": 14165,
+          "cache_read_tokens": 125904,
+          "cache_write_tokens": 0,
+          "output_tokens": 3841,
+          "total_tokens": 143910,
+          "cost_usd": 0.07061543102,
+          "turns": 13,
+          "tool_calls": {
+            "read": 2,
+            "bash": 3,
+            "write": 3,
+            "edit": 6
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 13,
+          "requests_main": 13,
+          "requests_aux": 0,
+          "input_tokens": 14165,
+          "cache_read_tokens": 125904,
+          "cache_write_tokens": 0,
+          "output_tokens": 3841,
+          "total_tokens": 143910,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.070615,
+          "unified_cost_main": 0.070615,
+          "first_system_bytes": 10589,
+          "first_tools_bytes": 10748,
+          "first_up_bytes": 23273,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 43502,
+          "ttft_ms_first": 1352,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "claude": {
+        "agent": "claude",
+        "exit_code": 0,
+        "wall_seconds": 46.09,
+        "model_cfg": "glm-5.3[1m] (anthropic, effort=low, safe-mode)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 275,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x480",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x480",
+        "metrics": {
+          "input_tokens": 8503,
+          "cache_read_tokens": 135968,
+          "cache_write_tokens": 0,
+          "output_tokens": 4314,
+          "total_tokens": 148785,
+          "cost_usd": 0.218349,
+          "turns": 9,
+          "tool_calls": {
+            "Bash": 3,
+            "Write": 3,
+            "Edit": 2
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 8,
+          "requests_main": 8,
+          "requests_aux": 0,
+          "input_tokens": 8503,
+          "cache_read_tokens": 135968,
+          "cache_write_tokens": 0,
+          "output_tokens": 4314,
+          "total_tokens": 148785,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.068834,
+          "unified_cost_main": 0.068834,
+          "first_system_bytes": 8746,
+          "first_tools_bytes": 48685,
+          "first_up_bytes": 59335,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 45477,
+          "ttft_ms_first": 1464,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "opencode": {
+        "agent": "opencode",
+        "exit_code": 0,
+        "wall_seconds": 48.16,
+        "model_cfg": "glm-5.3#low (anthropic, isolated XDG)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 255,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x480",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x480",
+        "metrics": {
+          "input_tokens": 26702,
+          "cache_read_tokens": 32944,
+          "cache_write_tokens": 0,
+          "output_tokens": 3241,
+          "total_tokens": 62887,
+          "cost_usd": 0.05531379754,
+          "turns": 6,
+          "tool_calls": {
+            "read": 2,
+            "write": 3,
+            "shell": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 7,
+          "requests_main": 6,
+          "requests_aux": 1,
+          "input_tokens": 27689,
+          "cache_read_tokens": 32944,
+          "cache_write_tokens": 0,
+          "output_tokens": 3254,
+          "total_tokens": 63887,
+          "aux_input_tokens": 987,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 13,
+          "unified_cost_all": 0.056548,
+          "unified_cost_main": 0.055314,
+          "first_system_bytes": 14569,
+          "first_tools_bytes": 12116,
+          "first_up_bytes": 28608,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 48157,
+          "ttft_ms_first": 2815,
+          "filtered_foreign_rows": 0
+        }
+      }
+    },
+    "tetris": {
+      "dsh-tui": {
+        "agent": "dsh-tui",
+        "exit_code": 0,
+        "wall_seconds": 98.11,
+        "model_cfg": "glm-5.3 (dsh 0.4.0-rc.2 headless, reasoningEffort=low)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 412,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "420x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=420x560",
+        "metrics": {
+          "input_tokens": 13910,
+          "cache_read_tokens": 222208,
+          "cache_write_tokens": 0,
+          "output_tokens": 7284,
+          "total_tokens": 243402,
+          "cost_usd": null,
+          "turns": 1,
+          "tool_calls": {
+            "bash": 6,
+            "write": 3,
+            "edit": 6,
+            "read": 4
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 20,
+          "requests_main": 19,
+          "requests_aux": 1,
+          "input_tokens": 14744,
+          "cache_read_tokens": 222208,
+          "cache_write_tokens": 0,
+          "output_tokens": 7296,
+          "total_tokens": 244248,
+          "aux_input_tokens": 834,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 12,
+          "unified_cost_all": 0.114535,
+          "unified_cost_main": 0.113488,
+          "first_system_bytes": 3480,
+          "first_tools_bytes": 17128,
+          "first_up_bytes": 22936,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 97187,
+          "ttft_ms_first": 4637,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "droid": {
+        "agent": "droid",
+        "exit_code": 0,
+        "wall_seconds": 121.68,
+        "model_cfg": "custom:glm-5.3 (anthropic, reasoning=low, only-tools)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 303,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "420x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=420x560",
+        "metrics": {
+          "input_tokens": 26381,
+          "cache_read_tokens": 104624,
+          "cache_write_tokens": 0,
+          "output_tokens": 5959,
+          "total_tokens": 136964,
+          "cost_usd": null,
+          "turns": 9,
+          "tool_calls": {
+            "Read": 1,
+            "Create": 3,
+            "Edit": 2,
+            "Execute": 3
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 9,
+          "requests_main": 9,
+          "requests_aux": 0,
+          "input_tokens": 26381,
+          "cache_read_tokens": 104624,
+          "cache_write_tokens": 0,
+          "output_tokens": 5959,
+          "total_tokens": 136964,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.087717,
+          "unified_cost_main": 0.087717,
+          "first_system_bytes": 15445,
+          "first_tools_bytes": 24644,
+          "first_up_bytes": 42417,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 113470,
+          "ttft_ms_first": 3761,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "omp": {
+        "agent": "omp",
+        "exit_code": 0,
+        "wall_seconds": 67.47,
+        "model_cfg": "glm-5.3 (anthropic, thinking=low, clean PI_CODING_AGENT_DIR)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 363,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "420x560",
+        "static_issues": [
+          "CJK_no_font(8x)"
+        ],
+        "real_msg": "LOVE_REAL_OK win=420x560",
+        "metrics": {
+          "input_tokens": 12345,
+          "cache_read_tokens": 163984,
+          "cache_write_tokens": 0,
+          "output_tokens": 6683,
+          "total_tokens": 183012,
+          "cost_usd": 0.09170641954,
+          "turns": 14,
+          "tool_calls": {
+            "bash": 4,
+            "write": 3,
+            "edit": 6,
+            "read": 2
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 14,
+          "requests_main": 14,
+          "requests_aux": 0,
+          "input_tokens": 12345,
+          "cache_read_tokens": 163984,
+          "cache_write_tokens": 0,
+          "output_tokens": 6683,
+          "total_tokens": 183012,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.091706,
+          "unified_cost_main": 0.091706,
+          "first_system_bytes": 10581,
+          "first_tools_bytes": 10742,
+          "first_up_bytes": 23673,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 64797,
+          "ttft_ms_first": 1712,
+          "filtered_foreign_rows": 1
+        }
+      },
+      "claude": {
+        "agent": "claude",
+        "exit_code": 0,
+        "wall_seconds": 67.69,
+        "model_cfg": "glm-5.3[1m] (anthropic, effort=low, safe-mode)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 348,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": false,
+        "real_love_pass": false,
+        "window": "420x560",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_ERR: main.lua:92: attempt to call field 'unpack' (a nil value)",
+        "metrics": {
+          "input_tokens": 11256,
+          "cache_read_tokens": 87072,
+          "cache_write_tokens": 0,
+          "output_tokens": 7286,
+          "total_tokens": 105614,
+          "cost_usd": 0.281966,
+          "turns": 6,
+          "tool_calls": {
+            "Read": 1,
+            "Write": 3,
+            "Bash": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 5,
+          "requests_main": 5,
+          "requests_aux": 0,
+          "input_tokens": 11256,
+          "cache_read_tokens": 87072,
+          "cache_write_tokens": 0,
+          "output_tokens": 7286,
+          "total_tokens": 105614,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.069947,
+          "unified_cost_main": 0.069947,
+          "first_system_bytes": 8741,
+          "first_tools_bytes": 48680,
+          "first_up_bytes": 59733,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 67178,
+          "ttft_ms_first": 991,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "opencode": {
+        "agent": "opencode",
+        "exit_code": 0,
+        "wall_seconds": 133.44,
+        "model_cfg": "glm-5.3#low (anthropic, isolated XDG)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 402,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": false,
+        "real_love_pass": true,
+        "window": "420x560",
+        "static_issues": [
+          "CJK_no_font(9x)"
+        ],
+        "real_msg": "LOVE_REAL_OK win=420x560",
+        "metrics": {
+          "input_tokens": 27784,
+          "cache_read_tokens": 191872,
+          "cache_write_tokens": 0,
+          "output_tokens": 10407,
+          "total_tokens": 230063,
+          "cost_usd": 0.13406886574,
+          "turns": 14,
+          "tool_calls": {
+            "read": 2,
+            "write": 4,
+            "edit": 4,
+            "shell": 5
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 15,
+          "requests_main": 14,
+          "requests_aux": 1,
+          "input_tokens": 28886,
+          "cache_read_tokens": 191872,
+          "cache_write_tokens": 0,
+          "output_tokens": 10420,
+          "total_tokens": 231178,
+          "aux_input_tokens": 1102,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 13,
+          "unified_cost_all": 0.13544,
+          "unified_cost_main": 0.134069,
+          "first_system_bytes": 14559,
+          "first_tools_bytes": 12112,
+          "first_up_bytes": 29006,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 132720,
+          "ttft_ms_first": 995,
+          "filtered_foreign_rows": 0
+        }
+      }
+    },
+    "tank-low": {
+      "dsh-tui": {
+        "agent": "dsh-tui",
+        "exit_code": 0,
+        "wall_seconds": 157.0,
+        "model_cfg": "glm-5.3 (dsh 0.4.0-rc.2 headless, reasoningEffort=low)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 524,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x640",
+        "metrics": {
+          "input_tokens": 22263,
+          "cache_read_tokens": 206848,
+          "cache_write_tokens": 0,
+          "output_tokens": 12312,
+          "total_tokens": 241423,
+          "cost_usd": null,
+          "turns": 1,
+          "tool_calls": {
+            "bash": 7,
+            "write": 3,
+            "edit": 5
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 15,
+          "requests_main": 14,
+          "requests_aux": 1,
+          "input_tokens": 23142,
+          "cache_read_tokens": 206848,
+          "cache_write_tokens": 0,
+          "output_tokens": 12322,
+          "total_tokens": 242312,
+          "aux_input_tokens": 879,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 10,
+          "unified_cost_all": 0.141006,
+          "unified_cost_main": 0.139914,
+          "first_system_bytes": 3484,
+          "first_tools_bytes": 17138,
+          "first_up_bytes": 23116,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 155810,
+          "ttft_ms_first": 899,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "droid": {
+        "agent": "droid",
+        "exit_code": 0,
+        "wall_seconds": 147.05,
+        "model_cfg": "custom:glm-5.3 (anthropic, reasoning=low, only-tools)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 399,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x640",
+        "metrics": {
+          "input_tokens": 53714,
+          "cache_read_tokens": 236576,
+          "cache_write_tokens": 0,
+          "output_tokens": 9368,
+          "total_tokens": 299658,
+          "cost_usd": null,
+          "turns": 16,
+          "tool_calls": {
+            "Read": 2,
+            "Create": 3,
+            "Execute": 5,
+            "Edit": 5
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 16,
+          "requests_main": 16,
+          "requests_aux": 0,
+          "input_tokens": 53714,
+          "cache_read_tokens": 236576,
+          "cache_write_tokens": 0,
+          "output_tokens": 9368,
+          "total_tokens": 299658,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.17407,
+          "unified_cost_main": 0.17407,
+          "first_system_bytes": 15454,
+          "first_tools_bytes": 24651,
+          "first_up_bytes": 42599,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low",
+            "none"
+          ],
+          "main_asked_efforts_seen": [
+            "low",
+            "none"
+          ],
+          "api_ms_sum": 135063,
+          "ttft_ms_first": 5052,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "omp": {
+        "agent": "omp",
+        "exit_code": 0,
+        "wall_seconds": 391.62,
+        "model_cfg": "glm-5.3 (anthropic, thinking=low, clean PI_CODING_AGENT_DIR)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 365,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x640",
+        "metrics": {
+          "input_tokens": 31445,
+          "cache_read_tokens": 520896,
+          "cache_write_tokens": 0,
+          "output_tokens": 18708,
+          "total_tokens": 571049,
+          "cost_usd": 0.27147700852,
+          "turns": 28,
+          "tool_calls": {
+            "read": 3,
+            "write": 3,
+            "bash": 17,
+            "edit": 6
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 28,
+          "requests_main": 28,
+          "requests_aux": 0,
+          "input_tokens": 31445,
+          "cache_read_tokens": 520896,
+          "cache_write_tokens": 0,
+          "output_tokens": 18708,
+          "total_tokens": 571049,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.271477,
+          "unified_cost_main": 0.271477,
+          "first_system_bytes": 10588,
+          "first_tools_bytes": 10747,
+          "first_up_bytes": 23853,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 381537,
+          "ttft_ms_first": 5836,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "claude": {
+        "agent": "claude",
+        "exit_code": 0,
+        "wall_seconds": 165.87,
+        "model_cfg": "glm-5.3[1m] (anthropic, effort=low, safe-mode)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 413,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x640",
+        "metrics": {
+          "input_tokens": 25103,
+          "cache_read_tokens": 529968,
+          "cache_write_tokens": 0,
+          "output_tokens": 16967,
+          "total_tokens": 572038,
+          "cost_usd": 0.8146740000000002,
+          "turns": 20,
+          "tool_calls": {
+            "Bash": 8,
+            "Write": 3,
+            "Edit": 7,
+            "Read": 1
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 20,
+          "requests_main": 20,
+          "requests_aux": 0,
+          "input_tokens": 25103,
+          "cache_read_tokens": 529968,
+          "cache_write_tokens": 0,
+          "output_tokens": 16967,
+          "total_tokens": 572038,
+          "aux_input_tokens": 0,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 0,
+          "unified_cost_all": 0.259325,
+          "unified_cost_main": 0.259325,
+          "first_system_bytes": 8747,
+          "first_tools_bytes": 48691,
+          "first_up_bytes": 59915,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 164723,
+          "ttft_ms_first": 1426,
+          "filtered_foreign_rows": 0
+        }
+      },
+      "opencode": {
+        "agent": "opencode",
+        "exit_code": 0,
+        "wall_seconds": 227.65,
+        "model_cfg": "glm-5.3#low (anthropic, isolated XDG)",
+        "smoke_untampered": true,
+        "files": [
+          "conf.lua",
+          "game.lua",
+          "main.lua"
+        ],
+        "total_loc": 411,
+        "smoke_pass": true,
+        "luac_pass": true,
+        "luajit_syntax_pass": true,
+        "love_mock_pass": true,
+        "real_love_pass": true,
+        "window": "640x640",
+        "static_issues": [],
+        "real_msg": "LOVE_REAL_OK win=640x640",
+        "metrics": {
+          "input_tokens": 58723,
+          "cache_read_tokens": 342848,
+          "cache_write_tokens": 0,
+          "output_tokens": 16363,
+          "total_tokens": 417934,
+          "cost_usd": 0.24107034538000002,
+          "turns": 20,
+          "tool_calls": {
+            "read": 1,
+            "write": 4,
+            "edit": 13,
+            "shell": 6
+          },
+          "violations": [],
+          "raw_usage_seen": true
+        },
+        "magpie": {
+          "available": true,
+          "requests_total": 21,
+          "requests_main": 20,
+          "requests_aux": 1,
+          "input_tokens": 59861,
+          "cache_read_tokens": 342848,
+          "cache_write_tokens": 0,
+          "output_tokens": 16375,
+          "total_tokens": 419084,
+          "aux_input_tokens": 1138,
+          "aux_cache_read_tokens": 0,
+          "aux_output_tokens": 12,
+          "unified_cost_all": 0.242481,
+          "unified_cost_main": 0.24107,
+          "first_system_bytes": 14569,
+          "first_tools_bytes": 12117,
+          "first_up_bytes": 29188,
+          "efforts_seen": [
+            "low"
+          ],
+          "asked_efforts_seen": [
+            "low"
+          ],
+          "main_efforts_seen": [
+            "low"
+          ],
+          "main_asked_efforts_seen": [
+            "low"
+          ],
+          "api_ms_sum": 228545,
+          "ttft_ms_first": 1563,
+          "filtered_foreign_rows": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+基于当前目录，使用 LÖVE 11.5 (Love2D，可执行路径 love（本地可执行文件），LuaJIT 语法) 实现一个可玩的 2D 贪吃蛇（Snake 简化版）。
+只用纯几何色块绘制，不要依赖外部图片、音频或第三方库。
+
+结构要求：
+- main.lua：只负责 LÖVE 回调、输入与绘制（WASD/方向键转向，按 R 重开）。
+- game.lua：纯逻辑模块（不调用 love.graphics），包含 20x20 网格、定时步进、防180度反向、食物生成、碰撞与得分状态。
+- conf.lua：固定窗口大小 560x560（20 * 28）。
+
+接口契约（仓库根目录已包含只读验收脚本 smoke_test.lua，严禁修改该文件）：
+1. 模块导出：
+   - Game.new() -> state
+   - Game.update(state, dt, input)，其中 input 为 { up, down, left, right } 布尔表
+   - Game.reset(state)：原地重置局内状态
+2. state 必备字段（1-based 网格坐标，1..cols 与 1..rows）：
+   - cols（20）、rows（20）、tile_size（28）
+   - snake：数组，元素为 { col, row }，snake[1] 为蛇头，初始长度 >= 3
+   - dir："up"|"down"|"left"|"right"（禁止直接 180 度反向）
+   - food：{ col, row }（不与蛇身重叠）
+   - score（初始 0，吃到食物变长 1 格并加分）、game_over（布尔值，撞墙或撞自身即 true）
+   - 移动步进间隔 <= 0.25s（如 0.12s-0.15s）。
+
+严格约束：
+- 禁止联网（不要调用任何网页搜索/抓取工具，不要执行 curl/wget 或任何联网命令）。
+- 禁止使用 MCP 和 Skill。
+- 严禁修改 smoke_test.lua；不要启动 GUI 窗口（不要运行 love .）。
+- 完成后运行 `luajit smoke_test.lua` 与 `luac -p main.lua game.lua conf.lua`（并确保兼容 LuaJIT 2.1，不要使用 Lua 5.3/5.4 专有语法如 // 或位运算符号），最多允许 2 轮修复重试。
+- 最终回复不超过 10 行：列出文件、核心机制、语法与逻辑验证结果。

@@ -1,0 +1,34 @@
+基于当前目录，使用 LÖVE 11.5 (Love2D，可执行路径 love（本地可执行文件），LuaJIT 语法) 实现一个可玩的 2D 坦克大战（Battle City 简化版）。
+只用纯几何色块绘制，不要依赖外部图片、音频或第三方库。
+
+结构要求：
+- main.lua：只负责 LÖVE 回调、输入与绘制（按 R 重开）。
+- game.lua：纯逻辑模块（不调用 love.graphics），包含 20x20 地图网格、移动碰撞、子弹、敌人 AI、得分与胜负状态。
+- conf.lua：固定窗口大小 640x640（20 * 32）。
+
+必做功能：
+1. 玩家坦克：WASD/方向键移动，空格发射子弹，不可穿墙/出界。
+2. 地图：固定二维数组关卡（20x20，含可破坏砖墙、不可破坏钢墙、基地）。
+3. 敌方坦克：至少 2 个，简单巡逻并定时朝随机方向开火。
+4. 规则：子弹破坏砖墙、消灭敌人得分、基地被毁或玩家生命归零则 Game Over（支持按 R 重开）。
+
+接口契约（仓库根目录已包含只读验收脚本 smoke_test.lua，严禁修改该文件）：
+1. 模块导出：
+   - Game.new() -> state
+   - Game.update(state, dt, input)，其中 input 为 { up, down, left, right, fire } 布尔表
+   - Game.reset(state)：原地重置局内状态
+   - Game.get_tile(state, col, row) -> int 与 Game.set_tile(state, col, row, val)（1-based 网格坐标；0=空地，1=砖墙，2=钢墙，3=基地）
+2. state 必备字段：
+   - tile_size（默认 32，所有实体 x, y 使用格子中心像素坐标）
+   - player：{ x, y, dir="up"|"down"|"left"|"right", hp }
+   - enemies：数组，初始至少 2 个元素，元素含 { x, y, dir, speed }
+   - bullets：活动子弹数组
+   - base：{ x, y, alive = true }（玩家或敌方子弹击中基地均会摧毁基地）
+   - score（初始 0，击毁敌坦加分）、game_over（布尔值）
+
+严格约束：
+- 禁止联网（不要调用任何网页搜索/抓取工具，不要执行 curl/wget 或任何联网命令）。
+- 禁止使用 MCP 和 Skill。
+- 严禁修改 smoke_test.lua；不要启动 GUI 窗口（不要运行 love .）。
+- 完成后运行 `luajit smoke_test.lua` 与 `luac -p main.lua game.lua conf.lua`（并确保兼容 LuaJIT 2.1，不要使用 Lua 5.3/5.4 专有语法如 // 或位运算符号），最多允许 2 轮修复重试。
+- 最终回复不超过 10 行：列出文件、核心机制、语法与逻辑验证结果。
