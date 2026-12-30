@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+  <rect x="0.5" y="0.5" width="959" height="319" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="20" y="28" font-size="14" font-weight="700" fill="#0f172a">分游戏折算成本对比（6 局 low + 坦克大战 high 对照）</text>
+  <rect x="555" y="17" width="10" height="10" rx="2" fill="#2563eb"/>
+  <text x="569" y="26" font-size="11.5" fill="#475569">dsh-tui</text>
+  <rect x="633" y="17" width="10" height="10" rx="2" fill="#059669"/>
+  <text x="647" y="26" font-size="11.5" fill="#475569">droid</text>
+  <rect x="711" y="17" width="10" height="10" rx="2" fill="#d97706"/>
+  <text x="725" y="26" font-size="11.5" fill="#475569">omp</text>
+  <rect x="789" y="17" width="10" height="10" rx="2" fill="#7c3aed"/>
+  <text x="803" y="26" font-size="11.5" fill="#475569">claude</text>
+  <rect x="867" y="17" width="10" height="10" rx="2" fill="#dc2626"/>
+  <text x="881" y="26" font-size="11.5" fill="#475569">opencode</text>
+  <line x1="58" y1="266.0" x2="938" y2="266.0" stroke="#e2e8f0"/>
+  <text x="50" y="270.0" text-anchor="end" font-size="11" fill="#64748b">0.00</text>
+  <line x1="58" y1="213.5" x2="938" y2="213.5" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+  <text x="50" y="217.5" text-anchor="end" font-size="11" fill="#64748b">0.13</text>
+  <line x1="58" y1="161.0" x2="938" y2="161.0" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+  <text x="50" y="165.0" text-anchor="end" font-size="11" fill="#64748b">0.26</text>
+  <line x1="58" y1="108.5" x2="938" y2="108.5" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+  <text x="50" y="112.5" text-anchor="end" font-size="11" fill="#64748b">0.38</text>
+  <line x1="58" y1="56.0" x2="938" y2="56.0" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+  <text x="50" y="60.0" text-anchor="end" font-size="11" fill="#64748b">0.51</text>
+  <rect x="72.8" y="243.1" width="17.6" height="22.9" rx="2" fill="#2563eb"/>
+  <rect x="92.4" y="239.9" width="17.6" height="26.1" rx="2" fill="#059669"/>
+  <rect x="112.1" y="245.4" width="17.6" height="20.6" rx="2" fill="#d97706"/>
+  <rect x="131.7" y="223.0" width="17.6" height="43.0" rx="2" fill="#7c3aed"/>
+  <rect x="151.3" y="223.6" width="17.6" height="42.4" rx="2" fill="#dc2626"/>
+  <text x="120.9" y="292" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">炸弹人</text>
+  <rect x="198.5" y="257.0" width="17.6" height="9.0" rx="2" fill="#2563eb"/>
+  <rect x="218.2" y="246.2" width="17.6" height="19.8" rx="2" fill="#059669"/>
+  <rect x="237.8" y="254.9" width="17.6" height="11.1" rx="2" fill="#d97706"/>
+  <rect x="257.4" y="241.4" width="17.6" height="24.6" rx="2" fill="#7c3aed"/>
+  <rect x="277.0" y="228.7" width="17.6" height="37.3" rx="2" fill="#dc2626"/>
+  <text x="246.6" y="292" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Flappy Bird</text>
+  <rect x="324.3" y="255.8" width="17.6" height="10.2" rx="2" fill="#2563eb"/>
+  <rect x="343.9" y="249.9" width="17.6" height="16.1" rx="2" fill="#059669"/>
+  <rect x="363.5" y="253.3" width="17.6" height="12.7" rx="2" fill="#d97706"/>
+  <rect x="383.1" y="247.9" width="17.6" height="18.1" rx="2" fill="#7c3aed"/>
+  <rect x="402.7" y="246.3" width="17.6" height="19.7" rx="2" fill="#dc2626"/>
+  <text x="372.3" y="292" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">贪吃蛇</text>
+  <rect x="450.0" y="244.0" width="17.6" height="22.0" rx="2" fill="#2563eb"/>
+  <rect x="469.6" y="240.5" width="17.6" height="25.5" rx="2" fill="#059669"/>
+  <rect x="489.2" y="237.1" width="17.6" height="28.9" rx="2" fill="#d97706"/>
+  <rect x="508.8" y="237.8" width="17.6" height="28.2" rx="2" fill="#7c3aed"/>
+  <rect x="528.4" y="242.9" width="17.6" height="23.1" rx="2" fill="#dc2626"/>
+  <text x="498.0" y="292" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">打砖块</text>
+  <rect x="575.7" y="219.1" width="17.6" height="46.9" rx="2" fill="#2563eb"/>
+  <rect x="595.3" y="230.1" width="17.6" height="35.9" rx="2" fill="#059669"/>
+  <rect x="614.9" y="228.5" width="17.6" height="37.5" rx="2" fill="#d97706"/>
+  <rect x="634.5" y="237.4" width="17.6" height="28.6" rx="2" fill="#7c3aed"/>
+  <rect x="654.1" y="210.6" width="17.6" height="55.4" rx="2" fill="#dc2626"/>
+  <text x="623.7" y="292" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">俄罗斯方块</text>
+  <rect x="701.4" y="208.3" width="17.6" height="57.7" rx="2" fill="#2563eb"/>
+  <rect x="721.0" y="194.8" width="17.6" height="71.2" rx="2" fill="#059669"/>
+  <rect x="740.6" y="154.9" width="17.6" height="111.1" rx="2" fill="#d97706"/>
+  <rect x="760.2" y="159.9" width="17.6" height="106.1" rx="2" fill="#7c3aed"/>
+  <rect x="779.8" y="166.8" width="17.6" height="99.2" rx="2" fill="#dc2626"/>
+  <text x="749.4" y="292" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">坦克大战 (low)</text>
+  <rect x="814.3" y="56" width="121.7" height="210" rx="4" fill="#f1f5f9"/>
+  <rect x="827.1" y="179.2" width="17.6" height="86.8" rx="2" fill="#2563eb"/>
+  <rect x="846.7" y="87.7" width="17.6" height="178.3" rx="2" fill="#059669"/>
+  <rect x="866.3" y="145.8" width="17.6" height="120.2" rx="2" fill="#d97706"/>
+  <rect x="885.9" y="134.0" width="17.6" height="132.0" rx="2" fill="#7c3aed"/>
+  <rect x="905.6" y="78.5" width="17.6" height="187.5" rx="2" fill="#dc2626"/>
+  <text x="875.1" y="292" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">坦克大战 (high)</text>
+  <text x="875.1" y="308" text-anchor="middle" font-size="10.5" fill="#64748b">（参考对照）</text>
+</svg>
